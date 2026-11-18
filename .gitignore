@@ -1,0 +1,14 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/work_report/
+*.csproj
+*.sln
+*.zip
+/[Rr]elease/
+.vs/
+.idea/
